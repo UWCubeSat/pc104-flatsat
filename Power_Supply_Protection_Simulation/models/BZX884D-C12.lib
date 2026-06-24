@@ -1,0 +1,49 @@
+*
+*******************************************
+*
+*BZX884D-C12
+*
+*NEXPERIA Germany GmbH
+*
+*Voltage regulator diodes
+*
+*
+*
+*
+* 
+*
+*IR    = 0,1µA @ VR = 8V
+*IZSM  = 2,5A  @ tp = 100µs
+*VZmax = 12,6V @ IZ = 5mA
+*
+*
+*
+*
+* 
+*
+*
+*Package pinning does not match Spice model pinning.
+*Package: SOD882D
+*
+*Package Pin 1: Cathode
+*Package Pin 2: Anode
+*
+*
+*
+*Extraction date (week/year): 38/2017
+*Simulator: PSPICE
+*
+*******************************************
+*#
+.MODEL BZX884D-C12 D
++ IS = 5.229E-15
++ N = 1.061
++ BV = 12
++ IBV = 0.005
++ RS = 0.4467
++ CJO = 4.928E-11
++ VJ = 0.575
++ M = 0.3292
++ FC = 0.5
+*##
+*

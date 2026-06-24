@@ -1,0 +1,17 @@
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+*/fp-info-cache
+*.kicad_prl
+*.sch-bak
+*.lck
+*.net
+
+PC104-FlatSat-backups/ 
+PC104-Bridge/PC104-Bridge-backups/
+PC104-Breakout/PC104-Breakout-backups/
+/#auto_saved_files#
+
+# VS Code local history (has its own nested .git)
+.history/

@@ -1,0 +1,20 @@
+.title KiCad schematic
+.include "models\INA280A3.lib"
+.include "models\PXP8R3-20QX.lib"
+.include "models\regulators.lib"
+.include "models\tl07xh_tl08xh.lib"
+.include "models\zener.lib"
+R101 /Vg GND 10k
+V101 /Batt GND dc 14
+XQ101 /Batt /Vg VIN_rp PXP8R3-20QX
+R102 Vin_shunt GND 1
+XD101 /Vg VIN_rp DI_BZT52C10
+C102 +5VA GND 10u
+XU101 VIN_rp GND +5VA LM7805
+C101 VIN_rp GND 10u
+R104 +5VA /over_I_ref 1k
+R103 VIN_rp Vin_shunt 5m
+XU102 VIN_rp Vin_shunt +5VA GND Net-_U102-Pad1_ INA280A3
+XU103 Net-_U102-Pad1_ /over_I_ref VIN_raw GND /Vg TL07XH_TL08XH
+R105 /over_I_ref GND 4k
+.end
