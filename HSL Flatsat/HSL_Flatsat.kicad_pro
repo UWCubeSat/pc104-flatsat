@@ -2102,13 +2102,17 @@
         "uuid": "506a3b6a-28a8-474a-a35a-c6a73a135fff"
       }
     ],
-    "used_designators": "H1-8,H307-312,#PWR1-32",
+    "used_designators": "J201,#PWR29",
     "variants": []
   },
   "sheets": [
     [
       "506a3b6a-28a8-474a-a35a-c6a73a135fff",
       "HSL_Flatsat"
+    ],
+    [
+      "4821fea3-e553-48f7-abc4-8fadeecbf76b",
+      "Interfacing"
     ]
   ],
   "text_variables": {},
